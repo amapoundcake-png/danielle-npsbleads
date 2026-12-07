@@ -24,8 +24,38 @@ The nonprofit profile is the #1 revenue priority. Danni pitches herself as a com
 
 
 
+## POSITIONING INSTRUCTION — READ BEFORE WRITING ANY BIO, PITCH, OR RESEARCH
+
+**Do not position Danni primarily as an influencer or social media creator.**
+
+Her primary professional identity is: **entertainer, media personality, host, actress, and creative entrepreneur.**
+
+Her digital following of approximately 75,000 is an additional commercial asset, not her entire value proposition. Never lead with follower count. Lead with professional credits.
+
+**Standard professional introduction (use this or a version of it):**
+Danni Adams is an Orlando-based entertainer, media personality, host, actress, and creative entrepreneur whose work spans television, commercial advertising, fashion, live entertainment, and digital media. Her television appearances include The Jennifer Hudson Show, Tamron Hall, TLC, Dr. Phil, and CNN. She has worked on commercial campaigns for national brands including T-Mobile and Sixt, hosted events including BET Beauty Brunch and Social Icon Influencer Conference, and been featured in Vogue, British Vogue, Essence, Ebony, and The Cut. Through her digital brand, Ama Pound Cake, and her podcast, Fixate On It With Danni, Adams brings entertainment, lifestyle, beauty, fashion, and cultural commentary together through personality-driven media. With a combined social following of approximately 75,000, she works across brand partnerships, on-camera campaigns, hosting, content production, and entertainment.
+
+**When researching opportunities, include:**
+- Television contributor and correspondent roles
+- Red carpet hosting
+- Brand spokesperson and ambassador roles
+- Commercial casting
+- Event emcee and hosting work
+- Media panels and speaking engagements
+- Product launch hosting
+- Podcast sponsorships
+- Brand campaign production
+- Editorial and fashion features
+
+**Ama Pound Cake** is her lifestyle and personality-driven brand.
+**Fixate On It With Danni** is her podcast and entertainment platform.
+
+Preserve this distinction in all pitches, bios, media kits, and business development research.
+
+---
+
 ## Who She Is
-Danielle Leona Adams, known professionally as **Danni Adams** and by her brand name **Ama Pound Cake**, is an Orlando-based actress, media personality, social media influencer, speaker, educator, and body image advocate.
+Danielle Leona Adams, known professionally as **Danni Adams** and by her brand name **Ama Pound Cake**, is an Orlando-based entertainer, media personality, host, actress, speaker, and creative entrepreneur.
 
 ## Contact
 - Email: amapoundcake@gmail.com

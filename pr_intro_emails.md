@@ -10,13 +10,13 @@
 
 Hello [First Name],
 
-My name is Danni Adams. I am an Orlando-based media personality, actress, host, and creative entrepreneur, and I would like to be considered for your press and creator distribution lists.
+My name is Danni Adams. I am an Orlando-based entertainer, media personality, host, and actress, and I would like to be considered for your press and creator distribution lists.
 
-My work spans television, commercial campaigns, live event hosting, and digital content creation. On the television side, I have appeared on The Jennifer Hudson Show, Tamron Hall, TLC, Fox News, and Dr. Phil, among others. I have also served as the on-camera host for the Social Icon Influencer Conference and BET Beauty Brunch, and I recently completed principal roles in national commercial campaigns for Sixt and Leach Law Firm.
+My work spans television, commercial campaigns, editorial features, live event hosting, and digital media. My television appearances include The Jennifer Hudson Show, Tamron Hall, TLC, Fox News, and Dr. Phil. I have served as the on-camera host for the Social Icon Influencer Conference and BET Beauty Brunch, completed principal commercial campaigns for Sixt and Leach Law Firm, and been featured in Vogue, British Vogue, Essence, Ebony, and The Cut.
 
-My digital platforms reach approximately 75,000 followers across Instagram and TikTok, with a 4% engagement rate and an audience that is 74% women between the ages of 25 and 54. My content spans lifestyle, beauty, food, fashion, and entertainment through my brand Ama Pound Cake and my podcast Fixate On It With Danni.
+Through my brand Ama Pound Cake and my podcast Fixate On It With Danni, I cover lifestyle, beauty, food, fashion, and entertainment across digital platforms, reaching approximately 75,000 followers with an audience that is 74% women between the ages of 25 and 54.
 
-I cover product launches, brand activations, press previews, and experiential events. I would genuinely welcome the opportunity to attend events, review products, and share coverage with my audience across platforms.
+I cover product launches, brand activations, press previews, and experiential events. I would genuinely welcome the opportunity to attend events, review products, and share coverage across platforms.
 
 If it would be helpful, I am happy to send my media kit or any additional information you may need.
 
@@ -37,11 +37,11 @@ Instagram: @amapoundcake
 
 Hello [First Name],
 
-I am reaching out to introduce myself as a resource for your clients who need on-camera talent, event hosts, and creator partners.
+I am reaching out to introduce myself as a resource for your clients who need on-camera talent, event hosts, and media personalities.
 
-My name is Danni Adams. I am an Orlando-based actress, media host, and entertainer with principal commercial credits for Sixt and Leach Law Firm, national television appearances including The Jennifer Hudson Show, Tamron Hall, TLC, and Fox News, and professional hosting credits including the Social Icon Influencer Conference and BET Beauty Brunch. I also hold a Vogue editorial feature and have appeared at Miami Swim Week.
+My name is Danni Adams. I am an Orlando-based entertainer, media personality, host, and actress. My television credits include The Jennifer Hudson Show, Tamron Hall, TLC, Fox News, and Dr. Phil. I have completed principal commercial campaigns for Sixt and Leach Law Firm, hosted BET Beauty Brunch and the Social Icon Influencer Conference, and been featured editorially in Vogue, British Vogue, Essence, Ebony, and The Cut. I have also appeared at Miami Swim Week and spoken at Harvard, the University of Ottawa, Bethune-Cookman University, and Full Sail University.
 
-Beyond entertainment, I bring a built-in audience. My platforms reach approximately 75,000 people, primarily women between 25 and 54 in Orlando, Atlanta, Miami, and New York. I also host a podcast, Fixate On It With Danni, expanding the reach of brand partnerships into audio.
+I bring a built-in audience as well. My platforms reach approximately 75,000 people, primarily women between 25 and 54 in Orlando, Atlanta, Miami, and New York. My podcast, Fixate On It With Danni, extends brand partnerships into audio.
 
 I am available for:
 - Event hosting and emcee work
