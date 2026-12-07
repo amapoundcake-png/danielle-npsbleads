@@ -1,0 +1,332 @@
+[
+  {
+    "outlet_or_event": "Fox 35 Good Day Orlando – Make it Monday",
+    "type": "TV_segment",
+    "location": "Orlando, FL",
+    "contact_or_submission": "fox35orlando.com (contact producers directly)",
+    "format": "Recurring lifestyle segment on Central Florida's morning show. Guests pitch products, services, and stories relevant to Central Florida audience.",
+    "why_relevant": "Danni's body image advocacy, lifestyle brand, and local Orlando presence are a strong fit. 'Make it Monday' format is perfect for a creator/entrepreneur story.",
+    "timing": "recurring",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Tampa Bay's Morning Blend (WFTS / Tampa Bay 28)",
+    "type": "TV_segment",
+    "location": "Tampa, FL",
+    "contact_or_submission": "app.smartsheet.com/b/form/f3ea31242a1e47889442b4021adc23e1",
+    "format": "Live-to-record morning lifestyle show. 4-minute guest segments. Submit form 3+ days in advance. Max 2 guests.",
+    "why_relevant": "Tampa market, lifestyle format. Danni's story—actress, speaker, creator, body image advocate—is exactly the kind of personality-driven segment this show books.",
+    "timing": "recurring",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Great Day Live (WTSP Tampa)",
+    "type": "TV_segment",
+    "location": "Tampa, FL",
+    "contact_or_submission": "Contact producer directly via WTSP.com",
+    "format": "Morning lifestyle and entertainment show on Tampa CBS affiliate. No online submission form; must contact producers directly.",
+    "why_relevant": "Tampa CBS affiliate morning show. Lifestyle, wellness, and women's stories are recurring topics. Danni's motivational angle and creative career are strong pitches.",
+    "timing": "recurring",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Fox Florida Tonight – On-Air Contributor",
+    "type": "TV_segment",
+    "location": "Florida (statewide)",
+    "contact_or_submission": "Contact Fox Florida Tonight directly",
+    "format": "Freelance on-air contributor role for Florida lifestyle show. Covers trends, culture, entertainment, and consumer stories.",
+    "why_relevant": "Contributor (not just guest) opportunity means recurring visibility. Danni's on-camera experience (TLC, Jennifer Hudson Show, Tamron Hall) makes her a credible pitch.",
+    "timing": "ongoing",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Good Morning Orlando (NewsRadio WFLA)",
+    "type": "TV_segment",
+    "location": "Orlando, FL",
+    "contact_or_submission": "Contact WFLA producers via iheartradio.com/wfla",
+    "format": "Weekdays 6–9 AM. Mix of news, political commentary, and engaging interviews. Guests cover Florida-relevant issues.",
+    "why_relevant": "Orlando news/talk platform. Danni's body image, creator economy, and women's empowerment angles have crossover appeal for a talk-format show.",
+    "timing": "recurring",
+    "priority": "medium"
+  },
+  {
+    "outlet_or_event": "Podfest Expo",
+    "type": "conference_speaking",
+    "location": "Orlando, FL (Renaissance Orlando Sea World)",
+    "contact_or_submission": "podfest.us",
+    "format": "Annual podcasting conference (Jan 14-17, 2027). Speaker submissions, exhibitor booths, networking. 1,500+ attendees.",
+    "why_relevant": "Directly relevant to 'Fixate On It With Danni' podcast. Speaking slot would position Danni as a voice in the creator/podcasting space. High-value networking with podcast community.",
+    "timing": "January 14-17, 2027",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Orlando International Fashion Week",
+    "type": "event_hosting",
+    "location": "Orlando, FL",
+    "contact_or_submission": "oifw.org",
+    "format": "Annual fashion week with runway shows, panels, and media coverage. Hosting and appearance opportunities.",
+    "why_relevant": "Danni's hosting credits (Social Icon Influencer Conference, BET Beauty Brunch) and fashion industry connections make her a natural host or featured personality.",
+    "timing": "November 2026 (annual)",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Elite Runway Experience",
+    "type": "event_hosting",
+    "location": "Orlando, FL (Disney Dolphin Hotel)",
+    "contact_or_submission": "Contact organizers directly",
+    "format": "High-end runway and fashion event at Disney Dolphin Hotel. Hosting and media appearances.",
+    "why_relevant": "Premium fashion event in Danni's backyard. Hosting role would generate press and content while reinforcing fashion/style credibility.",
+    "timing": "December 11, 2026",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Orlando Women's Conference (Orange Appeal Magazine)",
+    "type": "conference_speaking",
+    "location": "Orlando, FL",
+    "contact_or_submission": "orangeappealmagazine.com",
+    "format": "Annual women's conference hosted by Orange Appeal Magazine. Keynote and panel speaker opportunities.",
+    "why_relevant": "Orlando women's leadership and empowerment event. Danni's speaking topics (resilience, personal branding, confidence) are a direct match. Local name recognition helps.",
+    "timing": "annual (2027 TBD)",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Orange Appeal Magazine",
+    "type": "print_editorial",
+    "location": "Orlando, FL",
+    "contact_or_submission": "orangeappealmagazine.com",
+    "format": "Central Florida's lifestyle and women's magazine. Feature articles, contributor columns, and editorial coverage.",
+    "why_relevant": "Danni's body image advocacy, creative career, and Orlando community work are strong feature story angles for this local publication.",
+    "timing": "ongoing",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Orlando Style Magazine",
+    "type": "print_editorial",
+    "location": "Orlando, FL",
+    "contact_or_submission": "Contact editorial team via orlandostyle.com",
+    "format": "Central Florida lifestyle, fashion, and design magazine. Feature coverage and photo shoots.",
+    "why_relevant": "Fashion and lifestyle editorial. Danni's modeling credits (Vogue, The Cut) and plus-size fashion advocacy make her a compelling feature subject.",
+    "timing": "ongoing",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Orlando Magazine",
+    "type": "print_editorial",
+    "location": "Orlando, FL",
+    "contact_or_submission": "Contact editorial via orlandomagazine.com",
+    "format": "Central Florida's flagship city magazine. Feature profiles, 'best of' coverage, and community spotlights.",
+    "why_relevant": "High-prestige local press. Danni's Harvard speaking credit, TLC appearance, and nonprofit/community work make her a compelling profile subject.",
+    "timing": "ongoing",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Women Getting Visible Conference 2027",
+    "type": "conference_speaking",
+    "location": "Orlando, FL",
+    "contact_or_submission": "tally.so/r/b5J7A0 (speaker application)",
+    "format": "Speaker application for 2027 Women Getting Visible Conference in Orlando. Covers personal branding, visibility, and women's leadership.",
+    "why_relevant": "Exact alignment with Danni's speaking topics: visibility, personal branding, confidence. Speaker application form is active.",
+    "timing": "2027 (apply now)",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "SCORE Central Florida Women's Conference 2026",
+    "type": "conference_speaking",
+    "location": "Orlando, FL",
+    "contact_or_submission": "score.org/fl/central-florida",
+    "format": "Annual women's business conference hosted by SCORE Central Florida. Speaker and panelist opportunities for entrepreneurs and business leaders.",
+    "why_relevant": "Entrepreneur/business audience. Danni's personal branding, creator economy, and career reinvention story is perfect for a business-focused women's audience.",
+    "timing": "2026 (annual)",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Seminole Leadership Conference",
+    "type": "conference_speaking",
+    "location": "Seminole County, FL",
+    "contact_or_submission": "Contact Seminole County organizers directly",
+    "format": "Annual leadership conference. Danni has previously delivered keynote on 'Perseverance, Grace & Growth' here.",
+    "why_relevant": "Danni is a returning keynote speaker. Strong case for repeat booking with expanded topic or new angle.",
+    "timing": "annual",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "I Am Unshaken 2027",
+    "type": "conference_speaking",
+    "location": "Florida",
+    "contact_or_submission": "happeningnext.com (event listing found)",
+    "format": "Women's empowerment conference. Faith-based and resilience themes.",
+    "why_relevant": "Danni's 'Perseverance, Grace & Growth' and 'Nobody Is Coming to Save You' topics align with empowerment/resilience programming.",
+    "timing": "2027",
+    "priority": "medium"
+  },
+  {
+    "outlet_or_event": "Sisterhood Conference (Z Radio Orlando)",
+    "type": "conference_speaking",
+    "location": "Orlando, FL",
+    "contact_or_submission": "zradio.org",
+    "format": "Women's community conference tied to Z Radio Orlando. Speaker and media opportunities.",
+    "why_relevant": "Orlando women's community event. Danni's body image, confidence, and empowerment topics are a strong content match.",
+    "timing": "annual",
+    "priority": "medium"
+  },
+  {
+    "outlet_or_event": "BET Beauty Brunch (returning engagement)",
+    "type": "event_hosting",
+    "location": "varies",
+    "contact_or_submission": "Contact BET Events directly",
+    "format": "BET-hosted beauty and lifestyle brunch event. Danni previously hosted. High-profile audience.",
+    "why_relevant": "Danni is a previous host—strong case for recurring booking. BET audience is core @amapoundcake demographic.",
+    "timing": "ongoing (annual or semi-annual)",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Social Icon Influencer Conference (returning engagement)",
+    "type": "event_hosting",
+    "location": "varies",
+    "contact_or_submission": "Contact Social Icon organizers directly",
+    "format": "Influencer industry conference. Danni previously hosted. Creator and brand audience.",
+    "why_relevant": "Previous hosting engagement. Recurring role reinforces Danni's position as an authority in the creator economy space.",
+    "timing": "ongoing",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Florida Influencer & Creator Conference (emerging)",
+    "type": "conference_speaking",
+    "location": "Miami or Orlando, FL",
+    "contact_or_submission": "Search eventbrite.com for current listings",
+    "format": "Creator economy and influencer marketing events emerging in Florida markets. Speaker, panelist, and host opportunities.",
+    "why_relevant": "Florida creator ecosystem is growing. Danni's platform, TV credits, and speaking history make her a strong panelist or keynote for creator-focused events.",
+    "timing": "ongoing (monitor for 2027 events)",
+    "priority": "medium"
+  },
+  {
+    "outlet_or_event": "Full Sail University – Speaker Series",
+    "type": "conference_speaking",
+    "location": "Winter Park, FL",
+    "contact_or_submission": "Contact Full Sail speaker relations or career development office",
+    "format": "Campus speaker series for media, entertainment, and digital arts students. Danni is a previous speaker.",
+    "why_relevant": "Previous engagement. Recurring appearances build academic credibility. Full Sail students are Danni's future collaborators and audience.",
+    "timing": "ongoing (semester-based)",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "Bethune-Cookman University – Speaker Series",
+    "type": "conference_speaking",
+    "location": "Daytona Beach, FL",
+    "contact_or_submission": "Contact BCU speaker bureau or student affairs",
+    "format": "HBCU campus speaker series. Career development, leadership, and entrepreneurship focus.",
+    "why_relevant": "Danni is a previous speaker. HBCU audience deeply aligns with her community and personal brand. Strong case for annual return.",
+    "timing": "ongoing (semester-based)",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "WFTV Channel 9 – Women United Luncheon Coverage",
+    "type": "TV_segment",
+    "location": "Orlando, FL",
+    "contact_or_submission": "wftv.com (Channel 9 contact page)",
+    "format": "Annual Women United Luncheon covered by WFTV. 19th annual event features women community leaders. Media feature opportunities.",
+    "why_relevant": "Danni's nonprofit leadership (Institute for Body Image, Nonprofit Leader Award) and women's advocacy qualify her as a potential honoree or featured subject.",
+    "timing": "annual",
+    "priority": "medium"
+  },
+  {
+    "outlet_or_event": "Voyage Orlando / VoyageMIA Magazine",
+    "type": "digital_press",
+    "location": "Orlando / Miami, FL",
+    "contact_or_submission": "voyageorlando.com / voyagemia.com (submit story form)",
+    "format": "Digital city magazine series profiling local creatives, entrepreneurs, and community leaders. Self-submitted or editor-pitched profiles.",
+    "why_relevant": "High SEO value, shareable profiles. Danni's creative career, advocacy work, and entrepreneurship are exactly the story these outlets cover.",
+    "timing": "ongoing",
+    "priority": "medium"
+  },
+  {
+    "outlet_or_event": "Biscayne Times / Miami New Times – Feature Profile",
+    "type": "print_editorial",
+    "location": "Miami, FL",
+    "contact_or_submission": "Contact editorial via miaminewtimes.com",
+    "format": "Alt-weekly and digital coverage of Miami arts, culture, lifestyle, and community. Feature profiles and event coverage.",
+    "why_relevant": "Miami audience is Danni's #2 market. Miami New Times covers body image, lifestyle, and entertainment stories in depth.",
+    "timing": "ongoing",
+    "priority": "medium"
+  },
+  {
+    "outlet_or_event": "Orlando Sentinel – Community/Lifestyle Section",
+    "type": "print_editorial",
+    "location": "Orlando, FL",
+    "contact_or_submission": "Contact features desk via orlandosentinel.com",
+    "format": "Central Florida's flagship newspaper. Lifestyle, community, and arts features with strong digital reach.",
+    "why_relevant": "Earned media in the Orlando Sentinel provides credibility with nonprofit funders, speaking bookers, and local brands. Danni's community work is newsworthy.",
+    "timing": "ongoing",
+    "priority": "medium"
+  },
+  {
+    "outlet_or_event": "Creative Loafing Tampa Bay",
+    "type": "print_editorial",
+    "location": "Tampa, FL",
+    "contact_or_submission": "Contact editorial via cltampa.com",
+    "format": "Alt-weekly covering Tampa Bay arts, culture, food, and community. Feature profiles and event coverage.",
+    "why_relevant": "Tampa market coverage. Danni's body image advocacy and creative career fit the progressive, arts-forward editorial lens.",
+    "timing": "ongoing",
+    "priority": "low"
+  },
+  {
+    "outlet_or_event": "Florida Trend Magazine",
+    "type": "print_editorial",
+    "location": "St. Petersburg, FL (statewide)",
+    "contact_or_submission": "Contact editorial via floridatrend.com",
+    "format": "Florida's leading business magazine. Covers entrepreneurs, innovators, and business leaders statewide.",
+    "why_relevant": "Statewide reach. Danielle Adams consulting profile + Danni Adams entrepreneurship story could land a business-angle feature.",
+    "timing": "ongoing",
+    "priority": "medium"
+  },
+  {
+    "outlet_or_event": "Hype Magazine (ATL/Miami/Orlando)",
+    "type": "digital_press",
+    "location": "Miami / Orlando, FL",
+    "contact_or_submission": "hypemagazine.com",
+    "format": "Hip-hop and urban culture magazine with digital editions. Features artists, creators, and culture makers.",
+    "why_relevant": "Danni's multicultural audience, music video credits (Romeo Santos, Sony Music), and lifestyle brand align with Hype's editorial direction.",
+    "timing": "ongoing",
+    "priority": "medium"
+  },
+  {
+    "outlet_or_event": "ESSENCE Fest Orlando / South Florida Events",
+    "type": "event_hosting",
+    "location": "Orlando / Miami, FL",
+    "contact_or_submission": "essence.com/festival",
+    "format": "ESSENCE-branded events covering beauty, wellness, and culture for Black women. Hosting, panel, and appearance opportunities.",
+    "why_relevant": "Danni's core audience demographic (Black women, 25–54). Her body image advocacy, lifestyle brand, and media credits make her a strong panelist or host.",
+    "timing": "ongoing",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "She Is More Conference (Florida)",
+    "type": "conference_speaking",
+    "location": "Central Florida",
+    "contact_or_submission": "Search eventbrite.com for current listings",
+    "format": "Women's empowerment conference series in Central Florida. Speaker and workshop opportunities.",
+    "why_relevant": "Empowerment and resilience themes match Danni's speaking portfolio. Good regional networking with faith-based and nonprofit community.",
+    "timing": "ongoing (monitor for 2027 dates)",
+    "priority": "medium"
+  },
+  {
+    "outlet_or_event": "Create & Cultivate (Miami stop)",
+    "type": "conference_speaking",
+    "location": "Miami, FL",
+    "contact_or_submission": "createandcultivate.com/submit",
+    "format": "National conference for women in business and creative careers. Speaker submissions open annually. Miami stop has featured beauty, lifestyle, and creator voices.",
+    "why_relevant": "National platform, Miami audience. Danni's creator economy expertise and 'Nobody Is Coming to Save You' message resonate with C&C's entrepreneurial audience.",
+    "timing": "annual (2027 TBD)",
+    "priority": "high"
+  },
+  {
+    "outlet_or_event": "IGTV / Instagram Live Collab with Florida Creators",
+    "type": "digital_press",
+    "location": "Florida (virtual)",
+    "contact_or_submission": "Direct outreach via Instagram DM",
+    "format": "Co-hosted Instagram Lives and collaborative content with Florida-based creators, brands, and media personalities.",
+    "why_relevant": "Low-barrier visibility play. Florida creator network collaborations expand reach in Danni's top markets without travel.",
+    "timing": "ongoing",
+    "priority": "medium"
+  }
+]
