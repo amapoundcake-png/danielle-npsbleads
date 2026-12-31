@@ -55,7 +55,7 @@ SENDS = [
     {"to": "influencers@livetinted.com",        "name": "Live Tinted Team",        "greeting": "Hi Live Tinted Team,",        "brand": "Live Tinted"},
     {"to": "creators@hauslabs.com",             "name": "Haus Labs Team",          "greeting": "Hi Haus Labs Team,",          "brand": "Haus Labs"},
     {"to": "marketing@jonesroadbeauty.com",     "name": "Jones Road Beauty Team",  "greeting": "Hi Jones Road Beauty Team,",  "brand": "Jones Road Beauty"},
-    {"to": "influencer@btartboxnails.com",      "name": "BTArtBox Nails Team",     "greeting": "Hi BTArtBox Nails Team,",     "brand": "BTArtBox Nails"},
+
     {"to": "partnerships@cymbiotika.com",       "name": "Cymbiotika Team",         "greeting": "Hi Cymbiotika Team,",         "brand": "Cymbiotika"},
     {"to": "influencers@moonjuice.com",         "name": "Moon Juice Team",         "greeting": "Hi Moon Juice Team,",         "brand": "Moon Juice"},
     {"to": "press@seed.com",                    "name": "Seed Health Team",        "greeting": "Hi Seed Team,",               "brand": "Seed"},
