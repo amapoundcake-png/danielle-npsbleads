@@ -102,6 +102,11 @@ SENDS = [
     {"to": "care@maebe.co.uk",                  "name": "Maebe Team",              "greeting": "Hi Maebe Team,",              "brand": "Maebe"},
     {"to": "partnerships@drinkprime.com",       "name": "PRIME Hydration Team",    "greeting": "Hi PRIME Hydration Team,",    "brand": "PRIME Hydration"},
     {"to": "hello@deliciouslyella.com",         "name": "Deliciously Ella Team",   "greeting": "Hi Deliciously Ella Team,",   "brand": "Deliciously Ella"},
+    # --- FOUNDER BEAUTY BRANDS ---
+    {"to": "influencer@onesizebeauty.com",      "name": "ONE/SIZE Team",           "greeting": "Hi ONE/SIZE Team,",           "brand": "ONE/SIZE"},
+    {"to": "partnerships@povbeauty.com",         "name": "POV Beauty Team",         "greeting": "Hi POV Beauty Team,",         "brand": "POV Beauty"},
+    {"to": "hello@rhodeskin.com",                "name": "Rhode Team",              "greeting": "Hi Rhode Team,",              "brand": "Rhode"},
+    {"to": "support@sacheu.com",                 "name": "SACHEU Team",             "greeting": "Hi SACHEU Team,",             "brand": "SACHEU"},
     # --- FAUX FLORAL (Dec 31) ---
     {"to": "afloral@gen3marketing.com",         "name": "Afloral Team",            "greeting": "Hi Afloral Team,",            "brand": "Afloral"},
     {"to": "collaboration@lingsmoment.com",     "name": "Lings Moment Team",       "greeting": "Hi Lings Moment Team,",       "brand": "Ling's Moment"},
