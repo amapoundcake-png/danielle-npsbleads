@@ -110,6 +110,11 @@ SENDS = [
     {"to": "info@terramoonscosmetics.com",      "name": "Terra Moons Cosmetics Team","greeting": "Hi Terra Moons Cosmetics Team,","brand": "Terra Moons Cosmetics"},
     {"to": "naturium@laforce.nyc",              "name": "Naturium PR Team",        "greeting": "Hi Naturium Team,",           "brand": "Naturium"},
     {"to": "support@pinkybbeauty.com",          "name": "Pinky B Beauty Team",     "greeting": "Hi Pinky B Beauty Team,",     "brand": "Pinky B Beauty"},
+    {"to": "pr@slip.com",                       "name": "Slip PR Team",            "greeting": "Hi Slip Team,",               "brand": "Slip"},
+    {"to": "press@thehomeedit.com",             "name": "The Home Edit Team",      "greeting": "Hi The Home Edit Team,",      "brand": "The Home Edit"},
+    {"to": "hello@beatricevalenzuela.com",      "name": "Beatrice Valenzuela Team","greeting": "Hi Beatrice,",                "brand": "Beatrice Valenzuela"},
+    {"to": "hello@witanddelight.com",           "name": "Wit and Delight Team",    "greeting": "Hi Wit and Delight Team,",    "brand": "Wit and Delight"},
+    {"to": "info@candiceluter.com",             "name": "Candice Luter Team",      "greeting": "Hi Candice,",                 "brand": "Candice Luter Studio"},
     # --- FOUNDER BEAUTY BRANDS ---
     {"to": "influencer@onesizebeauty.com",      "name": "ONE/SIZE Team",           "greeting": "Hi ONE/SIZE Team,",           "brand": "ONE/SIZE"},
     {"to": "partnerships@povbeauty.com",         "name": "POV Beauty Team",         "greeting": "Hi POV Beauty Team,",         "brand": "POV Beauty"},
