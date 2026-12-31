@@ -123,7 +123,7 @@ SENDS = [
     {"to": "support@glowbydaye.com",            "name": "Glow By Daye Team",       "greeting": "Hi Glow By Daye Team,",       "brand": "Glow By Daye"},
     {"to": "support@thewrap.life",              "name": "The Wrap Life Team",      "greeting": "Hi Wrap Life Team,",          "brand": "The Wrap Life"},
     {"to": "hereforyou@hairbrella.com",         "name": "Hairbrella Team",         "greeting": "Hi Hairbrella Team,",         "brand": "Hairbrella"},
-    {"to": "info@teleties.com",                 "name": "TELETIES Team",           "greeting": "Hi TELETIES Team,",           "brand": "TELETIES"},
+    # TELETIES -- follow up June 2027 (info@teleties.com)
     {"to": "info@glitterbels.com",              "name": "Glitterbels Team",        "greeting": "Hi Glitterbels Team,",        "brand": "Glitterbels"},
     {"to": "peacecrown.d@gmail.com",            "name": "Peace Crownd Team",       "greeting": "Hi Peace Crown'd Team,",      "brand": "Peace Crown'd"},
     {"to": "hello@sassyhaircap.com",            "name": "Sassy Hair Cap Team",     "greeting": "Hi Sassy Hair Cap Team,",     "brand": "Sassy Hair Cap"},
