@@ -97,7 +97,7 @@ SENDS = [
     {"to": "press@evans.co.uk",                 "name": "Evans Team",              "greeting": "Hi Evans Team,",              "brand": "Evans"},
     # --- UK CREATOR BRANDS (Dec 31) ---
     {"to": "press@wearetala.com",               "name": "TALA Team",               "greeting": "Hi TALA Team,",               "brand": "TALA"},
-    {"to": "hello@shreddy.com",                 "name": "Shreddy Team",            "greeting": "Hi Shreddy Team,",            "brand": "Shreddy"},
+    # Shreddy -- follow up June 2027 (hello@shreddy.com)
     {"to": "press@refybeauty.com",              "name": "REFY Team",               "greeting": "Hi REFY Team,",               "brand": "REFY"},
     {"to": "care@maebe.co.uk",                  "name": "Maebe Team",              "greeting": "Hi Maebe Team,",              "brand": "Maebe"},
     {"to": "partnerships@drinkprime.com",       "name": "PRIME Hydration Team",    "greeting": "Hi PRIME Hydration Team,",    "brand": "PRIME Hydration"},
