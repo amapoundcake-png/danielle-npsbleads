@@ -1,5 +1,5 @@
 """
-Jan 11 follow-up -- all brand contacts from Dec 31 initial outreach
+Jan 11 follow-up -- all brand contacts from Dec 31 initial outreach + additional Dec 31 sends
 Run: python3.13 -I /home/user/danielle-npsbleads/resend_jan11_brands.py
 """
 import os, time, random, requests
@@ -78,6 +78,30 @@ SENDS = [
     {"to": "marketing@owalalife.com",           "name": "Owala Team",              "greeting": "Hi Owala Team,",              "brand": "Owala"},
     {"to": "press@stanley1913.com",             "name": "Stanley Team",            "greeting": "Hi Stanley Team,",            "brand": "Stanley"},
     {"to": "pr@simplemodern.com",               "name": "Simple Modern Team",      "greeting": "Hi Simple Modern Team,",      "brand": "Simple Modern"},
+    # --- ADDITIONAL DEC 31 SENDS ---
+    {"to": "influencer@sheglam.com",            "name": "SHEGLAM Team",            "greeting": "Hi SHEGLAM Team,",            "brand": "SHEGLAM"},
+    {"to": "support@elloproducts.com",          "name": "Ello Team",               "greeting": "Hello Ello Team,",            "brand": "Ello"},
+    {"to": "yottoy@yottoy.com",                 "name": "YOTTOY Team",             "greeting": "Hi YOTTOY Team,",             "brand": "YOTTOY"},
+    {"to": "essieDMI@mmlpr.com",                "name": "essie Team",              "greeting": "Hi essie Team,",              "brand": "essie"},
+    {"to": "info@sweetjuly.com",                "name": "Sweet July Team",         "greeting": "Hi Sweet July Team,",         "brand": "Sweet July"},
+    {"to": "info@linalily.com",                 "name": "Lina and Lily Team",      "greeting": "Hi Lina and Lily Team,",      "brand": "Lina and Lily"},
+    {"to": "support@waydamin.com",              "name": "WAYDAMIN Team",           "greeting": "Hi WAYDAMIN Team,",           "brand": "WAYDAMIN"},
+    # --- UK PLUS-SIZE FASHION (Dec 31) ---
+    {"to": "collabs@snagtights.com",            "name": "Snag Team",               "greeting": "Hi Snag Team,",               "brand": "Snag"},
+    {"to": "press@yoursclothing.co.uk",         "name": "Yours Clothing Team",     "greeting": "Hi Yours Clothing Team,",     "brand": "Yours Clothing"},
+    {"to": "press@simplybe.co.uk",              "name": "Simply Be Team",          "greeting": "Hi Simply Be Team,",          "brand": "Simply Be"},
+    {"to": "influencer@asos.com",               "name": "ASOS Curve Team",         "greeting": "Hi ASOS Curve Team,",         "brand": "ASOS Curve"},
+    {"to": "press@riverisland.com",             "name": "River Island Plus Team",  "greeting": "Hi River Island Plus Team,",  "brand": "River Island Plus"},
+    {"to": "press@ullapopken.com",              "name": "Ulla Popken Team",        "greeting": "Hi Ulla Popken Team,",        "brand": "Ulla Popken"},
+    {"to": "affiliates@hotter.com",             "name": "Hotter Shoes Team",       "greeting": "Hi Hotter Shoes Team,",       "brand": "Hotter Shoes"},
+    {"to": "press@evans.co.uk",                 "name": "Evans Team",              "greeting": "Hi Evans Team,",              "brand": "Evans"},
+    # --- UK CREATOR BRANDS (Dec 31) ---
+    {"to": "press@wearetala.com",               "name": "TALA Team",               "greeting": "Hi TALA Team,",               "brand": "TALA"},
+    {"to": "hello@shreddy.com",                 "name": "Shreddy Team",            "greeting": "Hi Shreddy Team,",            "brand": "Shreddy"},
+    {"to": "press@refybeauty.com",              "name": "REFY Team",               "greeting": "Hi REFY Team,",               "brand": "REFY"},
+    {"to": "care@maebe.co.uk",                  "name": "Maebe Team",              "greeting": "Hi Maebe Team,",              "brand": "Maebe"},
+    {"to": "partnerships@drinkprime.com",       "name": "PRIME Hydration Team",    "greeting": "Hi PRIME Hydration Team,",    "brand": "PRIME Hydration"},
+    {"to": "hello@deliciouslyella.com",         "name": "Deliciously Ella Team",   "greeting": "Hi Deliciously Ella Team,",   "brand": "Deliciously Ella"},
     # --- FAUX FLORAL (Dec 31) ---
     {"to": "afloral@gen3marketing.com",         "name": "Afloral Team",            "greeting": "Hi Afloral Team,",            "brand": "Afloral"},
     {"to": "collaboration@lingsmoment.com",     "name": "Lings Moment Team",       "greeting": "Hi Lings Moment Team,",       "brand": "Ling's Moment"},
