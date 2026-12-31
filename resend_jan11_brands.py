@@ -72,7 +72,7 @@ SENDS = [
     {"to": "friends@basksuncare.com",           "name": "Bask Suncare Team",       "greeting": "Hi Bask Suncare Team,",       "brand": "Bask Suncare"},
     {"to": "creator@ogee.com",                  "name": "Ogee Team",               "greeting": "Hi Ogee Team,",               "brand": "Ogee"},
     {"to": "partners@materialkitchen.com",      "name": "Material Kitchen Team",   "greeting": "Hi Material Kitchen Team,",   "brand": "Material Kitchen"},
-    {"to": "partnerships@branchbasics.com",     "name": "Branch Basics Team",      "greeting": "Hi Branch Basics Team,",      "brand": "Branch Basics"},
+    # Branch Basics -- follow up June 2027 (peyton@branchbasics.com)
     {"to": "marketing@pfcandleco.com",          "name": "P.F. Candle Co. Team",    "greeting": "Hi P.F. Candle Co. Team,",    "brand": "P.F. Candle Co."},
     {"to": "hello@medicube.us",                 "name": "Medicube Team",           "greeting": "Hi Medicube Team,",           "brand": "Medicube"},
     {"to": "marketing@owalalife.com",           "name": "Owala Team",              "greeting": "Hi Owala Team,",              "brand": "Owala"},
