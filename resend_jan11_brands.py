@@ -102,6 +102,14 @@ SENDS = [
     {"to": "care@maebe.co.uk",                  "name": "Maebe Team",              "greeting": "Hi Maebe Team,",              "brand": "Maebe"},
     {"to": "partnerships@drinkprime.com",       "name": "PRIME Hydration Team",    "greeting": "Hi PRIME Hydration Team,",    "brand": "PRIME Hydration"},
     {"to": "hello@deliciouslyella.com",         "name": "Deliciously Ella Team",   "greeting": "Hi Deliciously Ella Team,",   "brand": "Deliciously Ella"},
+    # --- INDIE BEAUTY BRANDS ---
+    {"to": "pr@saltnewyork.com",                "name": "Salt New York Team",      "greeting": "Hi Salt New York Team,",      "brand": "Salt New York"},
+    {"to": "INFO@BLENDBUNNYCOSMETICS.COM",      "name": "Blend Bunny Cosmetics Team","greeting": "Hi Blend Bunny Cosmetics Team,","brand": "Blend Bunny Cosmetics"},
+    {"to": "support@sushyglow.com",             "name": "SushyGlow Cosmetics Team","greeting": "Hi SushyGlow Cosmetics Team,","brand": "SushyGlow Cosmetics"},
+    {"to": "help@unearthlycosmetics.com",       "name": "Unearthly Cosmetics Team","greeting": "Hi Unearthly Cosmetics Team,","brand": "Unearthly Cosmetics"},
+    {"to": "info@terramoonscosmetics.com",      "name": "Terra Moons Cosmetics Team","greeting": "Hi Terra Moons Cosmetics Team,","brand": "Terra Moons Cosmetics"},
+    {"to": "naturium@laforce.nyc",              "name": "Naturium PR Team",        "greeting": "Hi Naturium Team,",           "brand": "Naturium"},
+    {"to": "support@pinkybbeauty.com",          "name": "Pinky B Beauty Team",     "greeting": "Hi Pinky B Beauty Team,",     "brand": "Pinky B Beauty"},
     # --- FOUNDER BEAUTY BRANDS ---
     {"to": "influencer@onesizebeauty.com",      "name": "ONE/SIZE Team",           "greeting": "Hi ONE/SIZE Team,",           "brand": "ONE/SIZE"},
     {"to": "partnerships@povbeauty.com",         "name": "POV Beauty Team",         "greeting": "Hi POV Beauty Team,",         "brand": "POV Beauty"},
