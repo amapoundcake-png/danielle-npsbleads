@@ -110,6 +110,9 @@ SENDS = [
     {"to": "info@terramoonscosmetics.com",      "name": "Terra Moons Cosmetics Team","greeting": "Hi Terra Moons Cosmetics Team,","brand": "Terra Moons Cosmetics"},
     {"to": "naturium@laforce.nyc",              "name": "Naturium PR Team",        "greeting": "Hi Naturium Team,",           "brand": "Naturium"},
     {"to": "support@pinkybbeauty.com",          "name": "Pinky B Beauty Team",     "greeting": "Hi Pinky B Beauty Team,",     "brand": "Pinky B Beauty"},
+    # --- EVENTS / HOSTING (Jan 1 sends) ---
+    {"to": "allie.betti@alsac.stjude.org",      "name": "Allie Betti",             "greeting": "Hi Allie,",                   "brand": "St. Jude Gala"},
+    # --- SUN CARE / SELF-TANNER ---
     {"to": "partnerships@lovingtan.com",         "name": "Loving Tan Team",         "greeting": "Hi Loving Tan Team,",         "brand": "Loving Tan"},
     {"to": "press@sttropeztan.com",             "name": "St. Tropez Team",         "greeting": "Hi St. Tropez Team,",         "brand": "St. Tropez"},
     {"to": "press@coola.com",                   "name": "COOLA Team",              "greeting": "Hi COOLA Team,",              "brand": "COOLA"},
