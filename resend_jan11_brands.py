@@ -110,6 +110,7 @@ SENDS = [
     {"to": "info@terramoonscosmetics.com",      "name": "Terra Moons Cosmetics Team","greeting": "Hi Terra Moons Cosmetics Team,","brand": "Terra Moons Cosmetics"},
     {"to": "naturium@laforce.nyc",              "name": "Naturium PR Team",        "greeting": "Hi Naturium Team,",           "brand": "Naturium"},
     {"to": "support@pinkybbeauty.com",          "name": "Pinky B Beauty Team",     "greeting": "Hi Pinky B Beauty Team,",     "brand": "Pinky B Beauty"},
+    {"to": "support@podfestexpo.com",           "name": "Podfest Team",            "greeting": "Hi Podfest Team,",            "brand": "Podfest Expo"},
     # --- FOOD / ENTERTAINMENT / CORPORATE (sent by research agent Dec 31) ---
     {"to": "press@cinnabon.com",                "name": "Cinnabon Team",           "greeting": "Hi Cinnabon Team,",           "brand": "Cinnabon"},
     {"to": "press@gap.com",                     "name": "Gap Inc. Team",           "greeting": "Hi Gap Inc. Team,",           "brand": "Gap Inc."},
