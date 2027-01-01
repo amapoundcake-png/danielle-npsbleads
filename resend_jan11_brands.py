@@ -110,6 +110,8 @@ SENDS = [
     {"to": "info@terramoonscosmetics.com",      "name": "Terra Moons Cosmetics Team","greeting": "Hi Terra Moons Cosmetics Team,","brand": "Terra Moons Cosmetics"},
     {"to": "naturium@laforce.nyc",              "name": "Naturium PR Team",        "greeting": "Hi Naturium Team,",           "brand": "Naturium"},
     {"to": "support@pinkybbeauty.com",          "name": "Pinky B Beauty Team",     "greeting": "Hi Pinky B Beauty Team,",     "brand": "Pinky B Beauty"},
+    {"to": "marketing@maono.com",               "name": "Maono Team",              "greeting": "Hi Maono Team,",              "brand": "Maono"},
+    {"to": "ad-sales@libsyn.com",               "name": "Libsyn Team",             "greeting": "Hi Libsyn Team,",             "brand": "Libsyn"},
     {"to": "hannahl@ragan.com",                 "name": "Hannah",                  "greeting": "Hi Hannah,",                  "brand": "Ragan Communications"},
     {"to": "AlyssaS@ragan.com",                 "name": "Alyssa Smith",            "greeting": "Hi Alyssa,",                  "brand": "Ragan Communications"},
     {"to": "kimberlye@ragan.com",               "name": "Kimberly Egan",           "greeting": "Hi Kimberly,",                "brand": "Ragan Communications"},
